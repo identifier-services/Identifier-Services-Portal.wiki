@@ -1,4 +1,4 @@
-#####Previous Step - [Initialize CyVerse Agave Tenant](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Initialize-Agave-Tenant-(CyVerse))
+#####Previous Step - [Store Client Keys](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Store-Client-Keys)
 
 ***
 
