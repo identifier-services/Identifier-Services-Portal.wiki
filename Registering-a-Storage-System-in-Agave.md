@@ -4,12 +4,12 @@ We have decided against handling user credentials in the portal itself, users mu
 
 Please follow these steps to register your storage system with Agave on CyVerse.  You may skip any steps that you have previously completed (such as installing Git).
 
-1. Install Git
-2. Clone Agave API CLI Repository
-3. Initialize Tenant
-4. Create Token
-5. Edit Storage System Definition and Authorization Credentials
-6. Upload System Definition
-7. Verify System
-8. Verify Directory Content Listing
-9. Grant Identifier Services Read-Only Permission to System
+1. [Install Git](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Install-Git)
+2. [Clone Agave API CLI Repository](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Clone-Agave-API-CLI-Repository)
+3. [Initialize Tenant](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Initialize-Agave-Tenant-(CyVerse))
+4. [Create Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Create-Agave-API-Token)
+5. [Edit Storage System Definition and Authorization Credentials](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Edit-Storage-System-Definition)
+6. [Upload System Definition](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Upload-System-Definition)
+7. [Verify System](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Verify-System)
+8. [Verify Directory Content Listing](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Verify-Directory-Content-Listing)
+9. [Grant Identifier Services Read-Only Permission to System](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Grant-Identifier-Services-Read-Only-Permission-to-System)
