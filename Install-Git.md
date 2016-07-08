@@ -1,3 +1,3 @@
-Mac OS X
-Linux
-Windows
+Mac OS X  
+Linux  
+Windows  
