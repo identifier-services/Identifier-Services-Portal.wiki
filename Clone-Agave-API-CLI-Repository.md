@@ -19,8 +19,8 @@ Include the bin directory in your PATH:
 
 Export environment variables for your CyVerse login credentials:
 
-bash```export AGAVE_USERNAME=...   
-export AGAVE_PASSWORD=...```
+```export AGAVE_USERNAME=...   
+export AGAVE_PASSWORD=...```bash
 
 ***
 
