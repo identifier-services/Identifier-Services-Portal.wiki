@@ -1,4 +1,4 @@
-**Previous** - [List of Steps to Register a System](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Registering-a-Storage-System-in-Agave)
+####Previous - [List of Steps to Register a System](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Registering-a-Storage-System-in-Agave)
 
 Please use one of the following installers:
 
