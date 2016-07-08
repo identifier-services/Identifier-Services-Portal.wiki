@@ -17,9 +17,9 @@ Include the bin directory in your PATH:
 
 ```export PATH=$PATH:~/agave-cli/bin```
 
-Add your CyVerse credentials to your environment variables:
+Export environment variables for your CyVerse login credentials:
 
-```export AGAVE_USERNAME=...
+```export AGAVE_USERNAME=...  
 export AGAVE_PASSWORD=...```
 
 ***
