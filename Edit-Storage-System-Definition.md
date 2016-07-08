@@ -1,4 +1,4 @@
-#####Previous Step - [Create Agave Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Create-Agave-API-Token)
+#####Previous Step - [Generate Agave API Authorization Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Generate-Agave-API-Authorization-Token)
 
 ***
 
