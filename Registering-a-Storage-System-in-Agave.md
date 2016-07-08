@@ -5,7 +5,7 @@ We have decided against handling user credentials in the portal itself, users mu
 Please follow these steps to register your storage system with Agave on CyVerse.  You may skip any steps that you have previously completed (such as installing Git).
 
 1. Install Git
-2. Clone Repo
+2. Clone Agave API CLI Repository
 3. Initialize Tenant
 4. Create Token
 5. Edit Storage System Definition and Authorization Credentials
