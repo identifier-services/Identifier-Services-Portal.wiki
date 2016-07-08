@@ -4,7 +4,7 @@
 
 ######If you have not created a system definition JSON file, please do so now by following the steps listed in the previous step listed above.
 
-Upload your system definition file.  I will assume you file is called ```my-system.json```, replace with your actual file name if different.
+**Upload** your **system definition** file.  I will assume you file is called ```my-system.json```, replace with your actual file name, if different.
 
 ```bash
 $ systems-addupdate -v -F my-system.json
