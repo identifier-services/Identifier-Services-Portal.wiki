@@ -4,7 +4,7 @@
 
 ######If you have not stored your client keys, please follow the previous step listed above.
 
-
+Authenticate using your CyVerse username and password.
 
 ***
 
