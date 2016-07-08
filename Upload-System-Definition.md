@@ -2,11 +2,19 @@
 
 ***
 
-You will need to have the Agave API CLI cloned locally on your system, and a completed system definition file.
+######If you have not created a system definition JSON file, please do so now by following the steps listed in the previous step listed above.
 
-Please follow these instructions to clone the Agave API CLI.
+Upload your system definition file.  I will assume you file is called ```my-system.json```, replace with your actual file name if different.
 
-Please see this page to learn how to create a system definition file.
+```bash
+$ systems-addupdate -v -F my-system.json
+```
+
+The output should look like this:
+
+```
+:)
+```
 
 ***
 
