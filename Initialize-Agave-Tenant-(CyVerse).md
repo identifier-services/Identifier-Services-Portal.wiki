@@ -2,7 +2,9 @@
 
 ***
 
-######If you have not installed the Agave API Command Line Interface on your local system, please follow the previous step listed above to clone the repository and set up your environment variables.
+######If you have not installed the Agave API Command Line Interface on your local system, please follow the previous step listed above.
+
+
 
 ***
 
