@@ -4,25 +4,23 @@
 
 For this example, we will start in our home directory:
 
-```cd ~```
+```$ cd ~```
 
 Clone the repository:
 
-```git clone https://bitbucket.org/taccaci/foundation-cli```
+```$ git clone https://bitbucket.org/taccaci/foundation-cli```
 
 
 Add the following lines to your shell login config file (e.g. ~/.bash_profile)
 
 Include the bin directory in your PATH:
 
-```export PATH=$PATH:~/agave-cli/bin
-```
+```export PATH=$PATH:~/agave-cli/bin```
 
-Add your CyVerse credentials to your environment variabls:
+Add your CyVerse credentials to your environment variables:
 
 ```export AGAVE_USERNAME=...
-export AGAVE_PASSWORD=...
-```
+export AGAVE_PASSWORD=...```
 
 ***
 
