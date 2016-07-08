@@ -28,7 +28,7 @@ Please select a tenant from the following list:
 Your choice [3]: 3
 ```
 
-Please choose the third option for CyVerse (formerly named iPlant).
+Please choose the third option to initiate the CyVerse Agave tenant (formerly named iPlant).
 
 ***
 
