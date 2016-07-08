@@ -6,6 +6,8 @@
 
 Run the tenants init command to choose from a list of Agave tenants.
 
+######(If you have not added the Agave API CLI bin directory to your path, you may need to run the command from ~/Agave/foundation-cli/)
+
 ```bash
 $ tenants-init
 ```
