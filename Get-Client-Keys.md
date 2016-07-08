@@ -12,4 +12,4 @@ You may use an existing client, or create a new one.  All used should have at le
 
 ***
 
-#####Next Step - [Create Agave API Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Create-Agave-API-Token)
+#####Next Step - [Generate Agave API Authorization Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Generate-Agave-API-Authorization-Token)
