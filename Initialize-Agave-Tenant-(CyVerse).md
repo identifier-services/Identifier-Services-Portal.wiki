@@ -9,6 +9,9 @@ Run the tenants init command to choose from a list of Agave tenants.
 ```bash
 $ tenants-init
 ```
+
+The output should look something like this:
+
 ```
 Please select a tenant from the following list:
 [0] agave.prod
