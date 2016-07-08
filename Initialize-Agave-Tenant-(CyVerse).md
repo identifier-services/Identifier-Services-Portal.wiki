@@ -38,4 +38,4 @@ You are now configured to interact with the APIs at https://agave.iplantc.org/
 
 ***
 
-#####Next Step - [Create Agave API Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Create-Agave-API-Token)
+#####Next Step - [Store Client Keys](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Store-Client-Keys)
