@@ -19,7 +19,7 @@ Add the following lines to your shell login config file (e.g. ~/.bash_profile):
 
 ```bash
 # Include the Agave API bin directory in your PATH
-export PATH=$PATH:~/agave/foundation-cli/bin
+export PATH=$PATH:~/Agave/foundation-cli/bin
 
 # Export environment variables for your CyVerse login credentials
 export AGAVE_USERNAME=...   
