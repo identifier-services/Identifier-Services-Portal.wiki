@@ -1,3 +1,5 @@
+Previous Step - Create Agave Token
+
 ```
 {
   "id": "sftp.storage.example.com",
@@ -18,3 +20,5 @@
   }
 }
 ```
+
+Next Step - Upload System Definition File
