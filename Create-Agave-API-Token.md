@@ -2,9 +2,13 @@
 
 ***
 
-######If you have not cloned the Agave API CLI, or initiated CyVerse as the Agave tenant, please follow the previous step listed above.
+######If you have not store your client keys, please follow the previous step listed above.
 
-Authenticate using your CyVerse username and password.
+You may use an existing client, or create a new one.  All used should have at least the DefaultApplication client, so it is not necessary to create a new client, although you may prefer to do so.
+
+**Option 1, Create new Client:**
+
+**Option 2, Use Existing Client:**
 
 ***
 
