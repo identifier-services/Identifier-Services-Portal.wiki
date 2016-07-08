@@ -18,7 +18,7 @@ $ git clone https://bitbucket.org/taccaci/foundation-cli
 Add the following lines to your shell login config file (e.g. ~/.bash_profile):
 
 ```bash
-# Include the Agave API bin directory in PATH
+# Include the Agave API bin directory in your PATH
 export PATH=$PATH:~/agave/foundation-cli/bin
 
 # Export environment variables for your CyVerse login credentials
