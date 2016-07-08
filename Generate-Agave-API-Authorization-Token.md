@@ -16,7 +16,7 @@ If your authentication token **expires**, you may **refresh** it with the follow
 $ auth-tokens-refresh -S
 ```
 
-Verify that everything is set up correctly, check your user profile:
+**Verify** that everything is set up correctly, check your user profile:
 
 ```bash
 $ profiles-list me
