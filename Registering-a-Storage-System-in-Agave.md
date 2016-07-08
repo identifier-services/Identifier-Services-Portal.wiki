@@ -1,4 +1,4 @@
-The Identifier Services Portal allows users to register files from their own systems without moving any data.  In order to do this, the user must register their system and user account credentials with Agave on CyVerse.  
+**The Identifier Services Portal** allows users to register files from their own systems without moving any data.  In order to do this, the user must register their system and user account credentials with Agave on CyVerse.  
 
 We have decided against handling user credentials in the portal itself, users must instead register their systems using the Agave API Command Line Interface.
 
