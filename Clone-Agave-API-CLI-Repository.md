@@ -2,7 +2,7 @@
 
 ***
 
-For this example, we will **start in our home directory**:
+For this example, we will start in our home directory:
 
 ```bash
 $ cd ~
@@ -15,7 +15,7 @@ $ git clone https://bitbucket.org/taccaci/foundation-cli
 ```
 
 
-**Add the following lines** to your shell login config file (e.g. ~/.bash_profile)
+Add the following lines to your shell login config file (e.g. ~/.bash_profile)
 
 Include the bin directory in your PATH:
 
