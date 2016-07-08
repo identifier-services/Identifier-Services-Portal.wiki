@@ -2,7 +2,7 @@
 
 ***
 
-If you have not cloned the Agave API CLI repository on your system, please follow these steps.
+If you do not have the Agave API CLI on your system, please follow the previous step listed above.
 
 ***
 
