@@ -1,4 +1,6 @@
-Previous Step - [Create Agave Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Create-Agave-API-Token)
+#####Previous Step - [Create Agave Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Create-Agave-API-Token)
+
+***
 
 ```
 {
@@ -21,4 +23,6 @@ Previous Step - [Create Agave Token](https://github.com/identifier-services/Iden
 }
 ```
 
-Next Step - [Upload System Definition File](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Upload-System-Definition)
+***
+
+#####Next Step - [Upload System Definition File](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Upload-System-Definition)
