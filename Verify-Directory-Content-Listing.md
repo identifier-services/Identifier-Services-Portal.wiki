@@ -1,0 +1,1 @@
+Verify that you can list directory contents of a registered system.
