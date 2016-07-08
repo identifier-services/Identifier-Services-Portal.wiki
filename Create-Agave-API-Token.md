@@ -2,7 +2,9 @@
 
 ***
 
-If you have not cloned the Agave API CLI repository on your system, please follow these steps.
+######If you have not cloned the Agave API CLI, or initiated CyVerse as the Agave tenant, please follow the previous step listed above.
+
+Authenticate using your CyVerse username and password.
 
 ***
 
