@@ -14,4 +14,4 @@ https://git-scm.com/download/linux
 
 https://git-scm.com/download/win
 
-######Next Step###### - [Clone Agave API CLI Repository](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Clone-Agave-API-CLI-Repository)
+#####Next Step - [Clone Agave API CLI Repository](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Clone-Agave-API-CLI-Repository)
