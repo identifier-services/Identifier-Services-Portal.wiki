@@ -28,6 +28,12 @@ export AGAVE_USERNAME=...
 export AGAVE_PASSWORD=...
 ```
 
+Source your config file for the changes to take effect.
+
+```bash
+$ source ~/.bash_profile
+```
+
 ***
 
 #####Next Step - [Initialize CyVerse Tenant](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Initialize-Agave-Tenant-(CyVerse))
