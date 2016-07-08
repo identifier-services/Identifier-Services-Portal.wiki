@@ -2,7 +2,7 @@
 
 ***
 
-######If you have not cloned the Agave API CLI, or initiated CyVerse as the Agave tenant, please follow the previous step listed above.
+######If you have not cloned the Agave API Command Line Interface, or initiated CyVerse as the Agave tenant, please follow the previous step listed above.
 
 Create a new Client:
 
