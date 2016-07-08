@@ -4,9 +4,7 @@
 
 ######If you have not cloned the Agave API CLI, or initiated CyVerse as the Agave tenant, please follow the previous step listed above.
 
-You may use an existing client, or create a new one.  All users should have at least the DefaultApplication client, so it is not necessary to create a new client, although you may prefer to do so.
-
-**Option 1, Create new Client:**
+Create a new Client:
 
 (the -S flag stores the new client's keys)
 
@@ -14,26 +12,7 @@ You may use an existing client, or create a new one.  All users should have at l
 $ clients-create -N cli_client -D "CyVerse IDS client" -u "$AGAVE_USERNAME" -p "$AGAVE_PASSWORD" -S
 ```
 
-**Option 2, Use Existing Client:**
-
-List existing clients:
-
-```bash
-$ clients-list -u $AGAVE_USERNAME -p $AGAVE_PASSWORD
-```
-
-The output may look something like this:
-
-```
-DefaultApplication
-some_other_client
-```
-
-Store keys for an existing client:
-
-```bash
-nevermind, there doesn't seem to be anyway to use an existing client
-```
+(You may use an existing client, but you cannot store the keys using the CLI, you would have to look them up and store them manually.  There is no harm in creating a new client, so that is the path that I recommend.)
 
 ***
 
