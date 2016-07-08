@@ -2,7 +2,7 @@
 
 We have decided against handling user credentials in the portal itself, users must instead register their systems using the Agave API Command Line Interface.
 
-**Please follow these steps** to register your storage system with Agave on CyVerse.  You may skip any steps that you have previously completed (such as installing Git).
+**Please follow these steps** to register your storage system with Agave on CyVerse.  You may skip any steps that you have previously completed (e.g. installing Git).
 
 1. [Install Git](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Install-Git)
 2. [Clone Agave API CLI Repository](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Clone-Agave-API-CLI-Repository)
