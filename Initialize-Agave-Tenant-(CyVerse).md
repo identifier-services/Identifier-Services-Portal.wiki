@@ -2,7 +2,7 @@
 
 ***
 
-If you do not have the Agave API CLI on your system, please follow the previous step listed above.
+######Please follow the previous step listed above if you do not have the Agave API CLI on your system.
 
 ***
 
