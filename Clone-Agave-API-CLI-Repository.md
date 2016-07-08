@@ -2,26 +2,26 @@
 
 ***
 
-For this example, we will start in our home directory:
+Create a directory called Agave (or another name that you prefer):
 
 ```bash
-$ cd ~
+$ mkdir ~/Agave
 ```
 
 Clone the repository:
 
 ```bash
+$ cd ~/Agave
 $ git clone https://bitbucket.org/taccaci/foundation-cli
 ```
 
-
-Add the following lines to your shell login config file (e.g. ~/.bash_profile)
+Add the following lines to your shell login config file (e.g. ~/.bash_profile).
 
 Include the bin directory in your PATH:
 
 ```bash
-export PATH=$PATH:~/agave-cli/bin
-```
+export PATH=$PATH:~/agave/foundation-cli/bin
+```(Include the bin directory in your PATH)
 
 Export environment variables for your CyVerse login credentials:
 
