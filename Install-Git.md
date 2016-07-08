@@ -2,15 +2,15 @@
 
 Please use one of the following installers:
 
-Mac OS X
+**Mac OS X:
 
 https://git-scm.com/download/mac
 
-Linux (many distros)
+**Linux (many distros):
 
 https://git-scm.com/download/linux
 
-Windows
+**Windows:
 
 https://git-scm.com/download/win
 
