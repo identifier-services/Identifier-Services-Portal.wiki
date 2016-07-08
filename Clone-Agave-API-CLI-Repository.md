@@ -2,7 +2,27 @@
 
 ***
 
-If you have not installed Git on your machine, please do so now.
+For this example, we will start in our home directory:
+
+```cd ~```
+
+Clone the repository:
+
+```git clone https://bitbucket.org/taccaci/foundation-cli```
+
+
+Add the following lines to your shell login config file (e.g. ~/.bash_profile)
+
+Include the bin directory in your PATH:
+
+```export PATH=$PATH:~/agave-cli/bin
+```
+
+Add your CyVerse credentials to your environment variabls:
+
+```export AGAVE_USERNAME=...
+export AGAVE_PASSWORD=...
+```
 
 ***
 
