@@ -2,6 +2,8 @@
 
 ***
 
+######If you do not have Git installed on your local system, please follow the link above to download an installer.
+
 Create a directory called Agave (or another name that you prefer):
 
 ```bash
