@@ -2,7 +2,7 @@
 
 ***
 
-There are about a dozen supported authentication protocols for registering systems in Agave, including iRODS and Amazon S3.  I will provide a couple simple examples using username/password or SSH keys; [refer to this documentation](http://agaveapi.co/documentation/tutorials/system-management-tutorial/#supported-data-and-authentication-protocols) for a more comprehensive set of examples.
+Agave supports about a dozen authentication protocols for accessing systems, including iRODS and Amazon S3.  I will provide a couple simple examples that will allow you to register a system using either username/password or SSH keys; [refer to this documentation](http://agaveapi.co/documentation/tutorials/system-management-tutorial/#supported-data-and-authentication-protocols) for a more comprehensive set of examples.
 
 **Option 1 - Authenticate with Username and Password:**
 
