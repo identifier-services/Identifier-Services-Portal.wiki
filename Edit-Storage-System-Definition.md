@@ -2,7 +2,7 @@
 
 ***
 
-There are about a dozen supported authentication protocols for registering systems in Agave, including Amazon S3.  I will provide examples for username/password and SSH keys; [refer to this documentation](http://agaveapi.co/documentation/tutorials/system-management-tutorial/#supported-data-and-authentication-protocols) for a fuller set of examples.
+There are about a dozen supported authentication protocols for registering systems in Agave, including Amazon S3.  I will provide examples for username/password and SSH keys; [refer to this documentation](http://agaveapi.co/documentation/tutorials/system-management-tutorial/#supported-data-and-authentication-protocols) for a more comprehensive set of examples.
 
 **Option 1 - Authenticate with Username and Password:**
 
