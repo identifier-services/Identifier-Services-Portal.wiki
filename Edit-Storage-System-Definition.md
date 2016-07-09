@@ -25,7 +25,7 @@
 }
 ```
 
-**Option 2 - Authenticate with SSH keys:***
+**Option 2 - Authenticate with SSH keys:**
 
 
 ***
