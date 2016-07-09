@@ -2,6 +2,8 @@
 
 ***
 
+**Option 1, Authenticate with Username and Password:**
+
 ```
 {
   "id": "sftp.storage.example.com",
@@ -22,6 +24,9 @@
   }
 }
 ```
+
+**Option 2, Authenticate with SSH keys:***
+
 
 ***
 
