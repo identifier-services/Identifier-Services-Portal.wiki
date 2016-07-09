@@ -33,6 +33,30 @@ Create a text file on your system called my-system.json (or another name that yo
 
 **Option 2 - Authenticate with SSH keys:**
 
+Create a text file on your system called my-system.json (or another name that you prefer) in an easily accessible directory.
+
+`my-system.json:`
+
+```
+{
+  "id": "sftp.storage.example.com",
+  "name": "Example SFTP Storage System",
+  "type": "STORAGE",
+  "description": "My example storage system using SFTP to store data for testing",
+  "storage": {
+    "host": "storage.example.com",
+    "port": 22,
+    "protocol": "SFTP",
+    "rootDir": "/",
+    "homeDir": "/home/apiuser",
+    "auth": {
+      "username": "apiuser",
+      "password": "changeit",
+      "type": "PASSWORD"
+    }
+  }
+}
+```
 
 ***
 
