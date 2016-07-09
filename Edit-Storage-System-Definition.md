@@ -8,7 +8,7 @@ Agave supports about a dozen authentication protocols for accessing systems, inc
 
 Create a text file on your system called my-system.json (or another name that you prefer) in an easily accessible directory.
 
-```my-system.json```:
+`my-system.json:`
 
 ```
 {
