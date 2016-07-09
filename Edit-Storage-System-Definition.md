@@ -2,7 +2,7 @@
 
 ***
 
-**Option 1, Authenticate with Username and Password:**
+**Option 1 - Authenticate with Username and Password:**
 
 ```
 {
@@ -25,7 +25,7 @@
 }
 ```
 
-**Option 2, Authenticate with SSH keys:***
+**Option 2 - Authenticate with SSH keys:***
 
 
 ***
