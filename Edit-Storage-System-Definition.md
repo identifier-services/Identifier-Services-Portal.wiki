@@ -6,6 +6,10 @@ Agave supports about a dozen authentication protocols for accessing systems, inc
 
 **Option 1 - Authenticate with Username and Password:**
 
+Create a text file on your system called my-system.json (or another name that you prefer) in an easily accessible directory.
+
+```my-system.json```:
+
 ```
 {
   "id": "sftp.storage.example.com",
