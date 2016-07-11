@@ -31,15 +31,11 @@ Create a text file on your system called my-system.json (or another name that yo
 }
 ```
 
-**id** - Any globally-unique (each system on CyVerse must be named distinctly) name that you choose to identify your system.  Note that if another CyVerse user has already named a system 'Corral', or 'My Laptop', you will need to choose another name.
-
-**name** - Arbitrary text, more of a short description than a name.
-
-**type** - 'Storage', indicates that we will not run jobs on this sytem.
-
-**description** - Arbitrary text.
-
-**host** - The hostname or IP address that you would use to SSH into the machine (e.g. corral.tacc.utexas.edu).
+* **id** - Any globally-unique (each system on CyVerse must be named distinctly) name that you choose to identify your system.  Note that if another CyVerse user has already named a system 'Corral', or 'My Laptop', you will need to choose another name.
+* **name** - Arbitrary text, more of a short description than a name.
+* **type** - 'Storage', indicates that we will not run jobs on this sytem.
+* **description** - Arbitrary text.
+* **host** - The hostname or IP address that you would use to SSH into the machine (e.g. corral.tacc.utexas.edu).
 
 ######Please see the Agave API [Systems Tutorial](http://agaveapi.co/documentation/tutorials/system-management-tutorial/#supported-data-and-authentication-protocols) for a full explanation of these fields.
 
