@@ -15,7 +15,7 @@ Create a text file on your system called my-system.json (or another name that yo
   "id": "foobar-corral",
   "name": "Foobar's Corral Storage System",
   "type": "STORAGE",
-  "description": "My storage system using SFTP to store data for testing",
+  "description": "My storage system using SFTP to store data",
   "storage": {
     "host": "corral.tacc.utexas.edu",
     "port": 22,
@@ -97,7 +97,7 @@ x9XxWDwpY1gJl7c8ppxraLXc7/i5NSsOFwWHi3WsGfah0fVN+/CixQKkgQDTISxP4WJgoaJxfzm7rwqb
   "id": "foobar-corral",
   "name": "Foobar's Corral Storage System",
   "type": "STORAGE",
-  "description": "My storage system using SFTP to store data for testing",
+  "description": "My storage system using SFTP to store data",
   "storage": {
     "host": "corral.tacc.utexas.edu",
     "port": 22,
