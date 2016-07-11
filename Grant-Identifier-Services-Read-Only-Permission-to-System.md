@@ -8,6 +8,12 @@ In order to register files on your system with your Identifier Services project,
 $ systems-roles-addupdate idsvc_user --roleusername idsvc_user --role GUEST
 ```
 
+Output should look like:
+
+```
+Successfully added roles for user idsvc_user
+```
+
 ######If your authorization token has expired, please refer to [Generate Agave API Authorization Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Generate-Agave-API-Authorization-Token).
 
 ***
