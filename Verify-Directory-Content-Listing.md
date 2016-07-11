@@ -2,7 +2,17 @@
 
 ***
 
-Verify that you can list directory contents of a registered system.
+**Verify** that you can **list directory contents** on your newly registered system:
+
+```bash
+$ systems-addupdate -v -F my-system.json
+```
+
+The output should look like this:
+
+```
+:)
+```
 
 ***
 
