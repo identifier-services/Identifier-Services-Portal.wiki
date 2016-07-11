@@ -23,8 +23,8 @@ Create a text file on your system called my-system.json (or another name that yo
     "rootDir": "/",
     "homeDir": "/home/apiuser",
     "auth": {
-      "username": "apiuser",
-      "password": "changeit",
+      "username": "foobar",
+      "password": "foobar'sPassword!123",
       "type": "PASSWORD"
     }
   }
