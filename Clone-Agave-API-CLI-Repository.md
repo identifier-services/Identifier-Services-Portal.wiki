@@ -10,16 +10,16 @@ Create a directory called Agave (or another name that you prefer):
 $ mkdir ~/Agave
 ```
 
-Clone the repository:
+#####Clone the repository:
 
-#####Option 1 - Clone with Git
+######Option 1 - Clone with Git
 
 ```bash
 $ cd ~/Agave
 $ git clone https://bitbucket.org/taccaci/foundation-cli
 ```
 
-#####Option 2 - Download
+######Option 2 - Download
 
 Download the [Agave API CLI respository](https://bitbucket.org/taccaci/foundation-cli/downloads), and unzip into your new ~/Agave folder.
 
