@@ -61,6 +61,8 @@ The output should look like this:
 }
 ```
 
+######If your authorization token has expired, please refer to [Generate Agave API Authorization Token](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Generate-Agave-API-Authorization-Token).
+
 ***
 
 #####Next Step - [Verify Registered System](https://github.com/identifier-services/Identifier-Services-Portal/wiki/Verify-System)
