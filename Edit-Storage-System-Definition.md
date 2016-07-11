@@ -21,7 +21,7 @@ Create a text file on your system called my-system.json (or another name that yo
     "port": 22,
     "protocol": "SFTP",
     "rootDir": "/",
-    "homeDir": "/home/apiuser",
+    "homeDir": "/home/amagill",
     "auth": {
       "username": "foobar",
       "password": "foobar's password",
@@ -35,6 +35,8 @@ Create a text file on your system called my-system.json (or another name that yo
 * **name** - Arbitrary text, more of a short description than a name.
 * **type** - 'Storage', indicates that we will not run jobs on this sytem.
 * **description** - Arbitrary text.
+* **rootDir** - This is the lowest level directory that you will be able to access when listing the directory contents on '/'.
+* **homeDir** - The path to use, relative to the rootDir, as you virtual home directory.  You may like to SSH in to your storage system to find the full path of your home directory using the ```pwd``` command.  On Corral, my home directory is ```/home/foobar```, however, on Wrangler, my home directory is ```/home/03738/foobar```.  You can use your work directory, or you scratch directory, as your virtual home directory (e.g. ```/home/foobar/scratch```).  Any request that does not begin with ```/``` will operate in your virtual home directory.
 * **host** - The hostname or IP address that you would use to SSH into the machine (e.g. corral.tacc.utexas.edu).
 * **port** - The port through which Agave will communicate with your storage system, please leave as 22.
 * **protocol** - The method through which Agave will communicate with your storage system, please leave as 'SFTP'.
