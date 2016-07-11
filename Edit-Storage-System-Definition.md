@@ -24,7 +24,7 @@ Create a text file on your system called my-system.json (or another name that yo
     "homeDir": "/home/apiuser",
     "auth": {
       "username": "foobar",
-      "password": "foobar'sPassword!123",
+      "password": "",
       "type": "PASSWORD"
     }
   }
