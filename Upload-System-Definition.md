@@ -13,7 +13,52 @@ $ systems-addupdate -v -F my-system.json
 The output should look like this:
 
 ```
-:)
+{
+    "_links": {
+        "credentials": {
+            "href": "https://agave.iplantc.org/systems/v2/foobar-corral/credentials"
+        },
+        "metadata": {
+            "href": "https://agave.iplantc.org/meta/v2/data/?q=%7B%22associationIds%22%3A%221701228229690453530-242ac117-0001-006%22%7D"
+        },
+        "owner": {
+            "href": "https://agave.iplantc.org/profiles/v2/foobar"
+        },
+        "roles": {
+            "href": "https://agave.iplantc.org/systems/v2/foobar-corral/roles"
+        },
+        "self": {
+            "href": "https://agave.iplantc.org/systems/v2/foobar-corral"
+        }
+    },
+    "available": true,
+    "default": false,
+    "description": "My storage system using SFTP to store data for testing",
+    "globalDefault": false,
+    "id": "foobar-corral",
+    "lastModified": "2016-07-11T09:01:04.725-05:00",
+    "name": "Foobar's Corral Storage System",
+    "owner": "foobar",
+    "public": false,
+    "revision": 1,
+    "site": null,
+    "status": "UP",
+    "storage": {
+        "auth": {
+            "type": "PASSWORD"
+        },
+        "homeDir": "/home/foobar",
+        "host": "corral.tacc.utexas.edu",
+        "mirror": false,
+        "port": 22,
+        "protocol": "SFTP",
+        "proxy": null,
+        "publicAppsDir": null,
+        "rootDir": "/"
+    },
+    "type": "STORAGE",
+    "uuid": "1701228229690453530-242ac117-0001-006"
+}
 ```
 
 ***
