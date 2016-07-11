@@ -33,7 +33,7 @@ The output should look like this:
     },
     "available": true,
     "default": false,
-    "description": "My storage system using SFTP to store data for testing",
+    "description": "My storage system using SFTP to store data",
     "globalDefault": false,
     "id": "foobar-corral",
     "lastModified": "2016-07-11T09:01:04.725-05:00",
