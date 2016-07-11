@@ -27,6 +27,7 @@ myworkdir
 We did not include a search path, so Agave returned the contents of my home directory.  We can list a specific path like this:
 
 ```bash
+files-list --systemId foobar-corral myworkdir
 ```
 
 Output:
@@ -37,7 +38,7 @@ README.txt
 temp
 ```
 
-Or:
+or
 
 ```bash
 $ files-list --systemId foobar-corral /
