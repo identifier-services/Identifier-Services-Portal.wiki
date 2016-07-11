@@ -24,7 +24,7 @@ Create a text file on your system called my-system.json (or another name that yo
     "homeDir": "/home/apiuser",
     "auth": {
       "username": "foobar",
-      "password": "",
+      "password": "foobar's password",
       "type": "PASSWORD"
     }
   }
@@ -110,6 +110,8 @@ x9XxWDwpY1gJl7c8ppxraLXc7/i5NSsOFwWHi3WsGfah0fVN+/CixQKkgQDTISxP4WJgoaJxfzm7rwqb
   }
 }
 ```
+
+Save your system definition file, and continue to the next step.
 
 ***
 
