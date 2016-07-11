@@ -24,7 +24,7 @@ $ git clone https://bitbucket.org/taccaci/foundation-cli
 Download the [Agave API CLI respository](https://bitbucket.org/taccaci/foundation-cli/downloads), and unzip into your new ~/Agave folder.
 
 
-#####Configuration
+#####Configuration:
 
 Add the following lines to your shell login config file (e.g. ~/.bash_profile):
 
