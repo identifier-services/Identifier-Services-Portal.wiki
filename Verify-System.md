@@ -2,7 +2,18 @@
 
 ***
 
-Verify that your system definition upload was successful.
+
+**Verify** that your **upload** was successful:
+
+```bash
+$ systems-addupdate -v -F my-system.json
+```
+
+The output should look like this:
+
+```
+:)
+```
 
 ***
 
