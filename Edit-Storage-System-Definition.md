@@ -12,12 +12,12 @@ Create a text file on your system called my-system.json (or another name that yo
 
 ```
 {
-  "id": "sftp.storage.example.com",
-  "name": "Example SFTP Storage System",
+  "id": "foobar-corral",
+  "name": "Foobar's Corral Storage System",
   "type": "STORAGE",
-  "description": "My example storage system using SFTP to store data for testing",
+  "description": "My storage system using SFTP to store data for testing",
   "storage": {
-    "host": "storage.example.com",
+    "host": "corral.tacc.utexas.edu",
     "port": 22,
     "protocol": "SFTP",
     "rootDir": "/",
@@ -36,6 +36,10 @@ Create a text file on your system called my-system.json (or another name that yo
 * **type** - 'Storage', indicates that we will not run jobs on this sytem.
 * **description** - Arbitrary text.
 * **host** - The hostname or IP address that you would use to SSH into the machine (e.g. corral.tacc.utexas.edu).
+* **port** - The port through which Agave will communicate with your storage system, please leave as 22.
+* **protocol** - The method through which Agave will communicate with your storage system, please leave as 'SFTP'.
+* **username** - The username you use to log into this system.
+* **password** - The password you use when logging into this system.
 
 ######Please see the Agave API [Systems Tutorial](http://agaveapi.co/documentation/tutorials/system-management-tutorial/#supported-data-and-authentication-protocols) for a full explanation of these fields.
 
@@ -93,7 +97,7 @@ x9XxWDwpY1gJl7c8ppxraLXc7/i5NSsOFwWHi3WsGfah0fVN+/CixQKkgQDTISxP4WJgoaJxfzm7rwqb
   "type": "STORAGE",
   "description": "My storage system using SFTP to store data for testing",
   "storage": {
-    "host": "storage.example.com",
+    "host": "corral.tacc.utexas.edu",
     "port": 22,
     "protocol": "SFTP",
     "rootDir": "/",
