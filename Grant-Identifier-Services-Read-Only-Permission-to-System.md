@@ -5,7 +5,7 @@
 In order to register files on your system with your Identifier Services project, the Identifier Services Portal will need read access to your storage system.  Please grand Read-Only permission to the portal's CyVerse user, idsvc_user:
 
 ```bash
-$ systems-roles-addupdate foobar-corral --roleusername idsvc_user --role GUEST
+$ systems-roles-addupdate --roleusername idsvc_user --role GUEST foobar-corral
 ```
 
 Output should look like:
